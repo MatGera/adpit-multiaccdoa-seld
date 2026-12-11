@@ -1,0 +1,15 @@
+# Python 3.12 or newer. Everything needs numpy; the rest depends on which
+# program runs where. On a Jetson, TensorRT and pycuda come with JetPack.
+numpy
+torch           # train.py, and edge.py with a .pt model
+paho-mqtt       # edge.py, server.py, vision.py
+sounddevice     # edge.py with a real microphone
+anthropic       # server.py maintenance reports (or use Ollama, see README)
+pytest          # tests
+
+# Optional, install when needed:
+#   onnx                    train.py --export
+#   pymupdf                 rag.py: PDF documents
+#   sentence-transformers   rag.py: semantic search (else keywords only)
+#   ifcopenshell            server.py --building model.ifc
+#   ultralytics             vision.py
