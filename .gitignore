@@ -1,77 +1,26 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.egg-info/
-*.egg
-dist/
-build/
-.eggs/
-*.whl
 .venv/
 venv/
-env/
+.pytest_cache/
 
-# Node
-node_modules/
-.next/
-.turbo/
-*.tsbuildinfo
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*.local
-
-# TensorRT / ML
-*.engine
-*.onnx
-*.plan
-*.trt
+# Models, features and data
 *.pt
-*.pth
-*.ckpt
-wandb/
-mlruns/
+*.onnx
+*.engine
+*.plan
+*.classes
+features-cache/
 
-# Docker
-.docker/
+# Server state
+*.db
+*.db-wal
+*.db-shm
 
-# OS
+# Editors and OS
+.idea/
+.vscode/
+*.swp
 .DS_Store
-Thumbs.db
-
-# Logs
-*.log
-logs/
-
-# Coverage
-htmlcov/
-.coverage
-.coverage.*
-coverage.xml
-
-# Alembic
-migrations/versions/__pycache__/
-
-# Helm
-helm/*/charts/
-
-# Pulumi
-infra/.pulumi/
-infra/Pulumi.*.yaml.bak
-
-# Data
-data/
-datasets/
-models/
-*.ifc
-*.glb
-*.gltf
-.cursor/
+.env
